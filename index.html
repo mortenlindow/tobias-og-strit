@@ -34,6 +34,9 @@
  .kolofon{margin-top:3em;border-top:1px solid #d9cfc1;padding-top:1em}
  .kolofon p{margin:.3em 0}
  a{color:var(--rød)}
+ a.knap{display:inline-block;background:var(--rød);color:#fff;text-decoration:none;padding:.5em 1.1em;border-radius:6px;
+   font:600 .9em -apple-system,system-ui,sans-serif}
+ a.knap:hover{background:#a5462f}
  @media (max-width:700px){header{grid-template-columns:1fr} h1{font-size:2em} main{padding-top:24px}}
 </style></head><body><main>
 <header>
@@ -43,12 +46,15 @@
   <p class="af">Skrevet og tegnet af Rud Østrup Olsen, 1953</p>
   <p>En børnebog, som Rud Østrup Olsen skrev og tegnede med farveblyant til sin søn i 1953:
    om købmand Tobias og drengen Strit, der lukker forretningen og bliver sørøvere.</p>
-  <p>Her kan du hente bogen som PDF og e-bog og se den som indtalt film.</p>
+  <p>Her kan du læse bogen, hente den som PDF og e-bog og se den som indtalt film.</p>
+  <p><a class="knap" href="laes.html">Læs bogen her →</a></p>
  </div>
 </header>
 
-<h2>Hent bogen</h2>
+<h2>Læs og hent bogen</h2>
 <div class="kortene">
+<a class="kort" href="laes.html"><span class="type">ONLINE</span><h3>Læs her på siden</h3>
+ <p>Hele historien med tegningerne, sat til at læse i browseren – på computer, tablet eller telefon.</p><span class="hent">Læs bogen →</span></a>
 <a class="kort" href="https://github.com/mortenlindow/tobias-og-strit/releases/download/v1/tobias-og-strit-som-soeroevere.pdf" download>
  <span class="type">PDF</span><h3>Bogen</h3><p>Den satte udgave med tegningerne og teksten sat med skrift. God til at læse og printe.</p><span class="hent">Hent · 41 MB</span></a>
 <a class="kort" href="https://github.com/mortenlindow/tobias-og-strit/releases/download/v1/tobias-og-strit-som-soeroevere-faksimile.pdf" download>
